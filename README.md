@@ -4,13 +4,13 @@
 
 **시각화에서 AI 에이전트까지, 실무자를 위한 데이터 분석**
 
-Sidney Yang 지음 · IDK SQUARED · v0.5 검토판
+Sidney Yang 지음 · IDK SQUARED · v1.0
 
 계산기가 있어도 우리는 아이들에게 산수를 가르칩니다. AI가 질문에 답하고 차트까지 그려 주는 지금, 데이터를 다루는 사람은 무엇을 알아야 할까요?
 
 2015년부터 2026년까지 HEARTCOUNT를 만들며 쓴 글을 엮었습니다. 분포를 읽는 법부터 AI가 내놓은 숫자를 검토하는 일까지, 데이터가 더 나은 판단으로 이어지는 과정을 살펴봅니다.
 
-[웹북 읽기](https://idk2-hc.github.io/from-data-to-decisions/) · [원본 PDF 받기](https://github.com/IDK2-HC/from-data-to-decisions/releases/download/v0.5/ebook-v0.5.pdf) · [오류 제보와 질문](https://github.com/IDK2-HC/from-data-to-decisions/issues/new/choose)
+[웹북 읽기](https://idk2-hc.github.io/from-data-to-decisions/) · [원본 PDF 받기](https://github.com/IDK2-HC/from-data-to-decisions/releases/download/v1.0/from-data-to-decisions-v1.0.pdf) · [오류 제보와 질문](https://github.com/IDK2-HC/from-data-to-decisions/issues/new/choose)
 
 <br clear="right">
 
@@ -26,7 +26,7 @@ Sidney Yang 지음 · IDK SQUARED · v0.5 검토판
 
 ## 독자 참여
 
-오류를 발견하면 쪽 번호와 함께 알려주세요. 웹북은 PDF에서 변환한 검토판입니다. 표와 그림의 숫자나 코드에 차이가 있으면 해당 판의 PDF를 함께 확인해 주세요. 공개 이슈에 개인정보나 사내 데이터는 올리지 마세요.
+오류를 발견하면 쪽 번호와 함께 알려주세요. 웹북은 PDF를 변환해 만들었습니다. 표와 그림의 숫자나 코드에 차이가 있으면 해당 판의 PDF를 함께 확인해 주세요. 공개 이슈에 개인정보나 사내 데이터는 올리지 마세요.
 
 본문과 그림은 원저작자의 권리를 따릅니다. 이용 문의는 PDF의 저작권 안내를 참고해 주세요.
 

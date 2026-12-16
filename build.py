@@ -116,7 +116,7 @@ doc = (doc.replace('@style', (reader / 'style.css').read_text(encoding='utf-8'))
        .replace('@script', (reader / 'reader.js').read_text(encoding='utf-8'))
        .replace('@cover', image('cover.webp', '데이터는 어떻게 판단이 되는가 표지', True))
        .replace('@menu', ''.join(menu)).replace('@body', ''.join(articles))
-       .replace('@pdf', root + '/releases/download/v0.5/ebook-v0.5.pdf')
+       .replace('@pdf', root + '/releases/download/v1.0/from-data-to-decisions-v1.0.pdf')
        .replace('@repo', root))
 output = Path('webbook.html') if portable else dest / 'index.html'
 output.write_text(doc, encoding='utf-8')
