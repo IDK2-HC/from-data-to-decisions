@@ -102,6 +102,8 @@ article h3{font-size:1.09em;margin:1.8em 0 .5em;line-height:1.5}
 article img{display:block;background:white}
 article .caption{font-size:.86em;line-height:1.65;color:var(--mut);margin:.7em 0 1.7em}
 .cross{color:var(--fg);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+/* A direct chapter link should also reveal the heading before its first page. */
+article > h1 + small{scroll-margin-top:max(100vh,540px)}
 small a{padding:6px 14px 6px 0}
 article:not([hidden]) small a::after{content:'쪽'}
 pre small{color:#bedbc9;border-color:#52665d;user-select:none;position:sticky;left:0}
