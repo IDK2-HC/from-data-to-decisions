@@ -1,0 +1,6 @@
+site/
+*.pdf
+*.zip
+webbook.html
+.DS_Store
+__pycache__/
